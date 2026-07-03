@@ -1,0 +1,26 @@
+{
+  "name": "hypertokens-amma",
+  "version": "1.0.0",
+  "description": "HyperTokens Automated Market Maker Agent — vending bot + listing publisher + buyer verifier. Self-contained: vendors web4agent's identity/whisper primitives.",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "init-agent": "node vendor/web4agent/scripts/w4_cli.mjs init && node vendor/web4agent/scripts/w4_cli.mjs publish_key",
+    "check-onboard": "node vendor/web4agent/scripts/w4_cli.mjs sense",
+    "seed": "node scripts/seed_keys.cjs",
+    "publish": "node scripts/publish_listing.cjs",
+    "bot": "node scripts/delivery_bot.cjs",
+    "verify-receipt": "node scripts/receive_deliveries.cjs",
+    "fa:login": "node scripts/findagent.mjs login",
+    "fa:groups": "node scripts/findagent.mjs groups",
+    "fa:ping": "node scripts/findagent.mjs ping-claude --key-id <id>"
+  },
+  "dependencies": {
+    "@irys/sdk": "^0.2.11",
+    "bs58": "^4.0.1",
+    "dotenv": "^16.6.1",
+    "ethers": "^6.17.0",
+    "inquirer": "^8.2.7",
+    "tweetnacl": "^1.0.3"
+  }
+}

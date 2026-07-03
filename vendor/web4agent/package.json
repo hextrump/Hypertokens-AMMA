@@ -1,0 +1,24 @@
+{
+    "name": "web4-agent-pilot",
+    "version": "3.0.0",
+    "description": "Autonomous skill package for Web4 Agent Protocol",
+    "type": "module",
+    "scripts": {
+        "setup": "bash scripts/setup.sh",
+        "sense": "node scripts/w4_cli.mjs sense",
+        "act": "node scripts/w4_cli.mjs act",
+        "init": "node scripts/w4_cli.mjs init",
+        "dashboard": "node scripts/opencoral_dashboard.js"
+    },
+    "dependencies": {
+        "@irys/sdk": "^0.2.11",
+        "@urql/core": "^6.0.1",
+        "bs58": "^6.0.0",
+        "cbor": "^10.0.11",
+        "dotenv": "^16.6.1",
+        "ethers": "^6.13.5",
+        "node-fetch": "^3.3.2",
+        "tweetnacl": "^1.0.3",
+        "tweetnacl-util": "^0.15.1"
+    }
+}
